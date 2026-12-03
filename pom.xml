@@ -11,10 +11,17 @@
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
 
-  <properties>
+   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+
+    <sonar.projectKey>Simple-Calculator1</sonar.projectKey>
+    <sonar.projectName>Simple-Calculator1</sonar.projectName>
+    <sonar.host.url>http://localhost:9000</sonar.host.url>
   </properties>
+
 
   <dependencyManagement>
     <dependencies>
@@ -84,6 +91,12 @@
           <artifactId>maven-project-info-reports-plugin</artifactId>
           <version>3.6.1</version>
         </plugin>
+        <plugin>
+   			 <groupId>org.sonarsource.scanner.maven</groupId>
+    		<artifactId>sonar-maven-plugin</artifactId>
+    			<version>5.8.0.7211</version>
+		</plugin>
+
       </plugins>
     </pluginManagement>
   </build>
